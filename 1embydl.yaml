@@ -49,12 +49,13 @@ payload:
   - emby.staryuki.com  #StarCore
   - emby.bbqwq.com  #bb
   - emby-cf.suil.dpdns.org #zmfs
-  - "+.dqx99999.shop" #liuguang
+  - \"++.dqx99999.shop\" #liuguang
   - micro.cr18.eu.org  #jms
-  - "+.ibukifuko.tech"   #ciweishou
+  - \"++.ibukifuko.tech\"   #ciweishou
   - khr368rpmof7.niubi.us.kg  #niu
-  - "+.69yun69.net" #69
-  - "+.9527.new.tg"  #9527
+  - \"++.69yun69.net\" #69
+  - \"++.9527.new.tg\"  #9527
   - '+.riroro.com'  #hehuan
   - '+.niubi.us.kg'  #ltx
   - '+.shufu.club' #shu
+  - video.emos.best  #emos
